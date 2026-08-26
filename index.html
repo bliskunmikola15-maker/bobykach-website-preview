@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bobykach — затишний месенджер</title>
+    <meta name="description" content="Bobykach — затишний месенджер, створений з думкою про людей. Миттєва швидкість, наскрізне шифрування, тисячі живих стікерів та синхронізація між усіма пристроями." />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="theme-color" content="#231F1C" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Sniglet&display=swap"
+      rel="stylesheet"
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Bobykach" />
+    <meta property="og:title" content="Bobykach — затишний месенджер" />
+    <meta property="og:description" content="Ніяких нав'язливих сповіщень чи токсичних кольорів. Тільки ви, ваші друзі та приємна атмосфера." />
+    <meta property="og:image" content="/og-image.jpg" />
+    <meta property="og:locale" content="uk_UA" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Bobykach — затишний месенджер" />
+    <meta name="twitter:description" content="Ніяких нав'язливих сповіщень чи токсичних кольорів. Тільки ви, ваші друзі та приємна атмосфера." />
+    <meta name="twitter:image" content="/og-image.jpg" />
+
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- TODO: заміни домен на реальний перед деплоєм -->
+    <link rel="canonical" href="https://bobykach.example.com/" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Bobykach",
+        "applicationCategory": "CommunicationApplication",
+        "operatingSystem": "Windows, macOS, Linux, Web",
+        "inLanguage": "uk",
+        "description": "Bobykach — затишний месенджер, створений з думкою про людей. Миттєва швидкість, наскрізне шифрування, тисячі живих стікерів та синхронізація між усіма пристроями.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "UAH" }
+      }
+    </script>
+
+    <script>
+      try {
+        var t = localStorage.getItem('theme');
+        if (t && t !== 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

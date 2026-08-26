@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: replace domain after deploy
+Sitemap: https://bobykach.example.com/sitemap.xml
