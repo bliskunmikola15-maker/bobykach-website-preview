@@ -1,6 +1,5 @@
 /* ========== Lenis Smooth Scroll (augen.pro style) ========== */
-html.lenis,
-html.lenis body {
+html.lenis {
   height: auto;
 }
 
@@ -168,6 +167,7 @@ html.lenis body {
   -webkit-backdrop-filter: blur(16px);
   position: relative;
   overflow: hidden;
+  isolation: isolate;
 }
 .portal-card h2 {
   font-size: 2rem;
