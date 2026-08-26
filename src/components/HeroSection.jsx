@@ -187,12 +187,13 @@ function PortalCard({ icon, title, subtitle, delay }) {
   };
 
   return (
-    <motion.div
+    <motion.button
       className="interactive portal-card"
-      initial={{ opacity: 0, y: 50 }}
+      initial={{ opacity: 0, y: 50, rotateX: 10 }}
       animate={{
         opacity: 1,
         y: 0,
+        rotateX: 0,
         transition: { duration: 0.8, delay, type: 'spring', bounce: 0.4 }
       }}
       transition={{ type: 'spring', stiffness: 400, damping: 25 }}
@@ -209,26 +210,22 @@ function PortalCard({ icon, title, subtitle, delay }) {
       }}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
+      style={{ rotateX, rotateY }}
     >
-      {/* Inner button gets ONLY 3D rotateX/rotateY — separated from backdrop-filter */}
-      <motion.button
-        className="portal-card-tilt"
-        style={{ rotateX, rotateY }}
-      >
-        <motion.div
-          aria-hidden="true"
-          className="portal-card-glow"
-          style={{
-            x: useTransform(mouseXSpring, [-0.5, 0.5], [-50, 50]),
-            y: useTransform(mouseYSpring, [-0.5, 0.5], [-50, 50])
-          }}
-        />
-        <div className="portal-card-icon">{icon}</div>
-        <div className="portal-card-text">
-          <h2>{title}</h2>
-          <p>{subtitle}</p>
-        </div>
-      </motion.button>
-    </motion.div>
+      <motion.div
+        aria-hidden="true"
+        className="portal-card-glow"
+        style={{
+          x: useTransform(mouseXSpring, [-0.5, 0.5], [-50, 50]),
+          y: useTransform(mouseYSpring, [-0.5, 0.5], [-50, 50])
+        }}
+      />
+
+      <div className="portal-card-icon">{icon}</div>
+      <div className="portal-card-text">
+        <h2>{title}</h2>
+        <p>{subtitle}</p>
+      </div>
+    </motion.button>
   );
 }

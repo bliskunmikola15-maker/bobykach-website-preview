@@ -3,7 +3,7 @@
   --bg-primary: #231F1C;
   --bg-secondary: #2D2824;
   --bg-card: #332D28;
-  --bg-card-glass: rgba(51, 45, 40, 0.88);
+  --bg-card-glass: rgba(51, 45, 40, 0.65);
   --text-primary: #EFEBE6;
   --text-secondary: #B0A8A0;
   --accent-terracotta: #D98364;
@@ -23,7 +23,7 @@
   --bg-primary: #FAF6ED;
   --bg-secondary: #F0E8D5;
   --bg-card: #FFFFFF;
-  --bg-card-glass: rgba(255, 255, 255, 0.88);
+  --bg-card-glass: rgba(255, 255, 255, 0.65);
   --text-primary: #3D352F;
   --text-secondary: #6B6056;
   --accent-terracotta: #D98364;
@@ -43,7 +43,7 @@
   --bg-primary: #141220;
   --bg-secondary: #1B1830;
   --bg-card: #221E38;
-  --bg-card-glass: rgba(34, 30, 56, 0.88);
+  --bg-card-glass: rgba(34, 30, 56, 0.65);
   --text-primary: #EFEBE6;
   --text-secondary: #A79FC0;
   --accent-terracotta: #D98364;
